@@ -1,0 +1,5 @@
+1. karena linked list itu tidak bisa langsung start dengen menyebut indexnya seperti array linkedlist perlu head node agar kita tau dari mana titik mulainya sebuah data kalau tidak ada head maka kita tidak tau mana data yang akan menjadi titik mulainya
+
+2. karena pada node di linkedlist itu tidak tersusun langsung bersebelahan di memori next itu berguna sebagai pointer untuk menunjuk setelah membaca data ini dia akan membaca data yang mana lagi node itu tidak langsung saling terhubung tanpa pointer dan saat pointernya null atau kosong dia akan langsung berhenti membaca walaupun masih ada data yang belum dibaca
+
+3. karena instruksi dalam array itu sangat banyak untuk meminndahkan angka ke depan dia harus memindahkan angka lainnya di geser 1 per 1 ke arah kanan untuk bisa menambahkan angka baru di depannya sedangkan di linkedlist bisa langsung memindahkannya dengan mengubah headnya sesuai dengan yang dia mau dan tinggal arahkan saja next angka di headnya itu ke reference selanjutnya maka itu sudah mengubah seluruh urutan yang akan bertambah 1 tidak seperti array yang harus menggeser sebanyak jumlah datanya
